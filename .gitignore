@@ -1,0 +1,14 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+~$*
+
+# Power BI temporary/cache files
+.cache/
+**/.pbi/
+**/Cache/
