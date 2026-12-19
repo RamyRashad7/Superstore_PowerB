@@ -63,19 +63,20 @@ Superstore_PowerB/
 
 ## 📊 Dashboard Preview
 
-The following screenshots highlight the main dashboards and analytical views developed in Power BI.
+The following screenshots showcase the different analytical views of the Power BI dashboard.
 
-<p align="center">
-  <img src="dashboard_screenshots/dashboard-overview.png" width="100%" alt="Dashboard Overview"/>
-</p>
+### 1. Dashboard Overview
 
-<p align="center">
-  <img src="dashboard_screenshots/regional-performance.png" width="100%" alt="Regional Performance"/>
-</p>
+![Dashboard Overview](dashboard_screenshots/dashboard-overview.png.png)
 
-<p align="center">
-  <img src="dashboard_screenshots/sales-analysis.png" width="100%" alt="Sales Analysis"/>
-</p>
+### 2. Regional Performance
+
+![Regional Performance](dashboard_screenshots/regional-performance.png.png)
+
+### 3. Sales Analysis
+
+![Sales Analysis](dashboard_screenshots/sales-analysis.png.png)
+
 ### 4. Sales Trends
 
 ![Sales Trends](dashboard_screenshots/Screenshot%202026-12-19%20160200.png)
