@@ -1,84 +1,145 @@
-# Superstore Sales Analysis | Power BI
+# 📊 Superstore Sales Analysis | Power BI
 
-A Power BI project built around the Sample Superstore sales dataset and a separate sales-targets file. The repository is organized to make the project files, source data, and dashboard screenshots easy to explore.
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-Data%20Source-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Field-Data%20Analysis-0078D4?style=for-the-badge)
 
-## Project Overview
+A Business Intelligence project developed using **Microsoft Power BI** to explore Superstore sales data, analyze business performance, and transform raw data into meaningful insights through interactive dashboards.
 
-This project uses:
-- **Superstore sales data** (`superstore_sales_2019.xls`)
-- **Sales targets data** (`sales_targets.csv`), containing Year, Region, and Sales Target fields
-- **Power BI Project file** (`Superstore.pbip`)
+---
 
-The goal is to explore Superstore sales data and compare sales performance with the provided targets. The exact KPIs, report pages, and visual findings should be documented here after the final dashboard is added and reviewed.
+## 📌 Project Overview
 
-## Repository Structure
+This project focuses on analyzing Superstore sales data and monitoring sales performance against predefined business targets.
+
+The dashboard provides different analytical views to help explore sales trends, evaluate regional performance, and support data-driven decision-making.
+
+### 🎯 Project Objectives
+
+- Analyze overall sales performance.
+- Explore regional sales distribution.
+- Identify sales trends and patterns.
+- Compare actual sales with predefined targets.
+- Present business insights through interactive visualizations.
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Dashboard development and data visualization |
+| Microsoft Excel | Sales data source |
+| CSV | Sales targets data |
+| Data Analysis | Exploring business performance |
+| Data Visualization | Presenting analytical insights |
+
+---
+
+## 📂 Repository Structure
 
 ```text
-Superstore-PowerBI-Portfolio/
+Superstore_PowerB/
 │
-├── Superstore.pbip
-├── Superstore.Report/                 # Add the report folder exported by Power BI
+├── Data_raw/
+│   ├── superstore_sales_2019.xls
+│   └── sales_targets.csv
 │
-├── data/
-│   └── raw/
-│       ├── superstore_sales_2019.xls
-│       └── sales_targets.csv
+├── dashboard_screenshots/
+│   ├── dashboard-overview.png
+│   ├── regional-performance.png
+│   ├── sales-analysis.png
+│   ├── Screenshot 2026-12-19 160200.png
+│   └── Screenshot 2026-12-19 160214.png
 │
-├── dashboard-screenshots/
-│   ├── overview.png                   # Add your screenshot(s)
-│   └── .gitkeep
+├── power Bi/
+│   └── Power BI Project Files
 │
 ├── .gitignore
 └── README.md
 ```
 
-## Tools & Technologies
+---
 
-- Microsoft Power BI Desktop
-- Power BI Project format (`.pbip`)
-- Excel (`.xls`)
-- CSV
+## 📊 Dashboard Preview
 
-## Data Sources
+The following screenshots showcase the different analytical views of the Power BI dashboard.
 
-| File | Description |
-|---|---|
-| `superstore_sales_2019.xls` | Source Superstore sales dataset |
-| `sales_targets.csv` | Sales targets by year and region |
+### 1. Dashboard Overview
 
-## Dashboard Preview
+![Dashboard Overview](dashboard_screenshots/dashboard-overview.png)
 
-Explore the Power BI dashboard through the following screenshots:
+### 2. Regional Performance
 
-| Dashboard Overview | Regional Performance | Sales Analysis |
-|:---:|:---:|:---:|
-| ![Dashboard Overview](dashboard_screenshots/dashboard-overview.png) | ![Regional Performance](dashboard_screenshots/regional-performance.png) | ![Sales Analysis](dashboard_screenshots/sales-analysis.png) |
+![Regional Performance](dashboard_screenshots/regional-performance.png)
 
-| Sales Trends | Detailed Sales Report |
-|:---:|:---:|
-| ![Sales Trends](dashboard_screenshots/sales-trends.png) | ![Detailed Sales Report](dashboard_screenshots/detailed-sales-report.png) |
-## How to Open the Project
+### 3. Sales Analysis
 
-1. Download or clone this repository.
-2. Make sure `Superstore.pbip` and its matching `Superstore.Report` folder are in the same directory.
-3. Open `Superstore.pbip` using Power BI Desktop.
-4. If Power BI asks you to locate the source files, update the data-source paths to the files in `data/raw/`.
-5. Refresh the data if required.
+![Sales Analysis](dashboard_screenshots/sales-analysis.png)
 
-> **Important:** The uploaded `Superstore.pbip` file references a folder named `Superstore.Report`. That report folder was not included in the files provided for this repository setup. Add the actual `Superstore.Report` folder from your Power BI project before publishing the repository as a complete, openable project. Do not create an empty replacement folder.
+### 4. Sales Trends
 
-## Key Findings
+![Sales Trends](dashboard_screenshots/Screenshot%202026-12-19%20160200.png)
 
-_Add verified findings from the completed dashboard here, such as top-performing regions, sales trends, and actual-versus-target performance. Only include results confirmed by the report._
+### 5. Detailed Sales Report
 
-## Author
+![Detailed Sales Report](dashboard_screenshots/Screenshot%202026-12-19%20160214.png)
 
-**Ramy Rashad**  
-Software Engineering Student | Junior Data Analyst
+---
+
+## 📈 Analysis Areas
+
+The project explores several business analysis areas:
+
+**Sales Performance**
+- Exploring sales performance across the dataset.
+- Understanding sales distribution and trends.
+
+**Regional Analysis**
+- Comparing sales performance across regions.
+- Exploring regional contributions to overall sales.
+
+**Target Analysis**
+- Comparing actual sales with predefined targets.
+- Monitoring performance against business objectives.
+
+**Data Visualization**
+- Using charts, tables, and interactive visual elements.
+- Presenting analytical information in an accessible format.
+
+---
+
+## 🚀 How to Run the Project
+
+1. Clone or download this repository.
+2. Open the `power Bi` folder.
+3. Locate the Power BI project file (`.pbip`).
+4. Open the project using Microsoft Power BI Desktop.
+5. Update data source paths if necessary.
+6. Refresh the data to load the latest available information.
+
+---
+
+## 👨‍💻 Author
+
+**Ramy Rashad**
+
+Software Engineering Student | Aspiring Data Analyst
+
+**Technical Interests:**
+- Data Analysis
+- SQL
+- Microsoft Excel
+- Power BI
+- Python
+- Data Visualization
+
+**Connect with me:**
 
 - GitHub: [RamyRashad7](https://github.com/RamyRashad7)
 - LinkedIn: [Ramy Rashad](https://www.linkedin.com/in/ramyrashad-635b64283/)
 
 ---
 
-If you find this project useful, feel free to explore the repository and connect with me.
+⭐ If you find this project interesting, feel free to explore the repository and connect with me.
+
