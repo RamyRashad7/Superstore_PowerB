@@ -52,11 +52,11 @@ Explore the Power BI dashboard through the following screenshots:
 
 | Dashboard Overview | Regional Performance | Sales Analysis |
 |:---:|:---:|:---:|
-| ![Dashboard Overview](dashboard-screenshots/dashboard-overview.png) | ![Regional Performance](dashboard-screenshots/regional-performance.png) | ![Sales Analysis](dashboard-screenshots/sales-analysis.png) |
+| ![Dashboard Overview](dashboard_screenshots/dashboard-overview.png) | ![Regional Performance](dashboard_screenshots/regional-performance.png) | ![Sales Analysis](dashboard_screenshots/sales-analysis.png) |
 
 | Sales Trends | Detailed Sales Report |
 |:---:|:---:|
-| ![Sales Trends](dashboard-screenshots/sales-trends.png) | ![Detailed Sales Report](dashboard-screenshots/detailed-sales-report.png) |
+| ![Sales Trends](dashboard_screenshots/sales-trends.png) | ![Detailed Sales Report](dashboard_screenshots/detailed-sales-report.png) |
 ## How to Open the Project
 
 1. Download or clone this repository.
