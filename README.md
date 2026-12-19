@@ -46,15 +46,15 @@ Superstore-PowerBI-Portfolio/
 | `superstore_sales_2019.xls` | Source Superstore sales dataset |
 | `sales_targets.csv` | Sales targets by year and region |
 
-## Dashboard Preview
+ ## Dashboard Preview
 
-Add your dashboard screenshots to the `dashboard-screenshots/` folder, then update the image paths below.
+Here are some screenshots of the Power BI dashboard:
 
-<!-- Example:
-![Dashboard Overview](dashboard-screenshots/overview.png)
--->
+| Dashboard Overview | Sales Analysis |
+|:---:|:---:|
+| ![Dashboard Overview](dashboard-screenshots/dashboard-overview.png) | ![Sales Analysis](dashboard-screenshots/sales-analysis.png) |
 
-*Dashboard screenshots will be added here.*
+
 
 ## How to Open the Project
 
