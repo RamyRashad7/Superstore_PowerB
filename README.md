@@ -48,12 +48,13 @@ Superstore-PowerBI-Portfolio/
 
  ## Dashboard Preview
 
-Here are some screenshots of the Power BI dashboard:
+## Dashboard Preview
 
-| Dashboard Overview | Sales Analysis |
-|:---:|:---:|
-| ![Dashboard Overview](dashboard-screenshots/dashboard-overview.png) | ![Sales Analysis](dashboard-screenshots/sales-analysis.png) |
+Here are three screenshots showcasing the Power BI dashboard:
 
+| Dashboard Overview | Sales Analysis | Regional Performance |
+|:---:|:---:|:---:|
+| ![Dashboard Overview](dashboard-screenshots/dashboard-overview.png) | ![Sales Analysis](dashboard-screenshots/sales-analysis.png) | ![Regional Performance](dashboard-screenshots/regional-performance.png) |
 
 
 ## How to Open the Project
