@@ -46,17 +46,17 @@ Superstore-PowerBI-Portfolio/
 | `superstore_sales_2019.xls` | Source Superstore sales dataset |
 | `sales_targets.csv` | Sales targets by year and region |
 
- ## Dashboard Preview
-
 ## Dashboard Preview
 
-Here are three screenshots showcasing the Power BI dashboard:
+Explore the Power BI dashboard through the following screenshots:
 
-| Dashboard Overview | Sales Analysis | Regional Performance |
+| Dashboard Overview | Regional Performance | Sales Analysis |
 |:---:|:---:|:---:|
-| ![Dashboard Overview](dashboard-screenshots/dashboard-overview.png) | ![Sales Analysis](dashboard-screenshots/sales-analysis.png) | ![Regional Performance](dashboard-screenshots/regional-performance.png) |
+| ![Dashboard Overview](dashboard-screenshots/dashboard-overview.png) | ![Regional Performance](dashboard-screenshots/regional-performance.png) | ![Sales Analysis](dashboard-screenshots/sales-analysis.png) |
 
-
+| Sales Trends | Detailed Sales Report |
+|:---:|:---:|
+| ![Sales Trends](dashboard-screenshots/sales-trends.png) | ![Detailed Sales Report](dashboard-screenshots/detailed-sales-report.png) |
 ## How to Open the Project
 
 1. Download or clone this repository.
